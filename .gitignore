@@ -1,0 +1,52 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Database & runtime uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Frontend / Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ML caches & generated evaluation outputs
+.cache/
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+ai-intelligence/ai/data/evaluation_results.csv
+ai-intelligence/ai/data/pair_analysis.csv
+
+# Logs, IDE, OS
+*.log
+*.tmp
+*.bak
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
