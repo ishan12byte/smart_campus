@@ -219,5 +219,5 @@ node --test tests/assignmentE2E.test.mjs
 
 ## Contributors & License
 
-- **Contributors:** Ishan Gupta (`ishan12byte`), Viyati Jain, Ishika Vig, Himanshu Saini
+- **Contributors:** Ishan Gupta, Viyati Jain, Ishika Vig, Himanshu Saini
 - **License:** [MIT License](LICENSE)
